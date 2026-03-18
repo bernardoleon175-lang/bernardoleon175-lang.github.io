@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles - Universidad Marista de Yucatán</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 3px solid #000000;
+            margin-bottom: 30px;
+        }
+
+        header img {
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            color: #000000;
+            font-size: 2.2rem;
+        }
+
+        .section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            color: #000000;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-left: 4px solid #000000;
+            padding-left: 10px;
+        }
+
+        .category {
+            font-size: 1.2rem;
+            font-weight: bold;
+            background-color: #f0f0f0;
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 10px 0;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #000000;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-link:hover {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="imagen/MARISTA.jpeg" alt="Campus de la Universidad Marista de Yucatán">
+            <h1>Universidad Marista de Yucatán</h1>
+            <p class="category">Categoría: Institución Privada Católica Marista</p>
+        </header>
+
+        <section class="section">
+            <h2>Programas Académicos Principales</h2>
+            <ul>
+                <li><strong>Licenciaturas:</strong> Administración de Empresas, Contaduría Pública, Mercadotecnia, Derecho, Psicología, Educación Primaria, Educación Preescolar</li>
+                <li><strong>Ingenierías:</strong> Ingeniería en Sistemas Computacionales, Ingeniería Industrial, Ingeniería Mecatrónica, Ingeniería en Gestión Empresarial</li>
+                <li><strong>Carreras técnicas:</strong> Técnico Superior Universitario en Desarrollo de Software, Técnico Superior Universitario en Marketing Digital, Técnico Superior Universitario en Logística</li>
+                <li><strong>Posgrados:</strong> Maestría en Administración de Empresas (MBA), Maestría en Psicología Educativa, Maestría en Derecho con Énfasis en Derecho Mercantil, Maestría en Innovación y Emprendimiento</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Ubicación Principal</h2>
+            <p>Periférico Norte Tablaje Catastral 13941, Temozón Nte, 97300 Mérida, Yuc.</p>
+            <div class="map-container">
+                <!-- Iframe de Google Maps con ubicación oficial de la Universidad Marista -->
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.495809176557!2d-89.6232527!3d21.0528507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f56767f4e0e703f%3A0x1ff8d5832d6dc0ad!2sUniversidad%20Marista%20de%20M%C3%A9rida%20A.C.!5e0!3m2!1ses-419!2smx!4v1771706355719!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+               </iframe>
+            </div>
+        </section>
+
+        <a href="index.html" class="back-link">Volver a Universidades Destacadas</a>
+    </div>
+</body>
+</html>

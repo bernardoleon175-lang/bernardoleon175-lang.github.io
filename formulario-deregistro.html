@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <link rel="stylesheet" href="styles.css">
+<title> Formulario de Contacto</title>
+<div class="container">
+<header class="header">
+    <h1>Formulario de Registro</h1>
+</header>
+<form action="send.php" method="post" class="form">
+<label for="name" class="form__label">Nombre</label>
+<input type="text" class="form__input" name="name" placeholder="Nombre" id="name">
+  
+<label for="age" class="form__label"> Edad</label>
+<input type="number" class="form__input" name="age" placeholder="Edad" id="age">
+
+<label for="carrera1" class="form__label">Carrera de Interés 1</label>
+<input type="text" class="form__input" name="carrera1" placeholder="Carrera1" id="carrera1">
+
+<label for="carrera2" class="form__label">Carrera de Interés 2</label>
+<input type="text" class="form__input" name="carrera2" placeholder="Carrera 2" id="carrera2">
+
+<label for="carrera3" class="form__label">Carrera de Interés 3</label>
+<input type="text" class="form__input" name="carrera3" placeholder="Carrera 3" id="carrera3">
+ 
+<input type="submit" name="send" value="Enviar Registro">
+</form>
+<style>
+        *{
+             
+            /* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* Contenedor del formulario - elegante y espacioso */
+.container {
+    background-color: #ffffff;
+    padding: 60px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 700px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Título - sofisticado */
+.container h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 45px;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Etiquetas - claras y profesionales */
+.form_label {
+    display: block;
+    margin-bottom: 10px;
+    color: #34495e;
+    font-weight: 500;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+}
+
+/* Campos de entrada - elegantes y cómodos */
+.form_input {
+    width: 100%;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    border: 1px solid #bdc3c7;
+    border-radius: 8px;
+    font-size: 17px;
+    font-family: 'Arial', sans-serif;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.form_input:focus {
+    outline: none;
+    border-color: #2c3e50;
+    box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.1);
+    background-color: #ffffff;
+}
+
+/* Botón de envío - distinguido y con presencia */
+input[type="submit"] {
+    width: 100%;
+    padding: 18px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Arial', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(44, 62, 80, 0.2);
+    letter-spacing: 0.5px;
+}
+
+input[type="submit"]:hover {
+    background-color: #34495e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(44, 62, 80, 0.3);
+}
+
+input[type="submit"]:active {
+    background-color: #2c3e50;
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(44, 62, 80, 0.2);
+}
+
+/* Enlace de retorno - discreto y elegante */
+.back-link {
+    width: 30%;
+    padding: 10px;
+    background-color: #0d2a47;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: 'Arial', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 12px;
+    box-shadow: 0 5px 10px rgba(44, 62, 80, 0.2);
+    letter-spacing: 0.5px;
+}
+
+.back-link:hover {
+    background-color: #1a4f84;
+    color: #0f1113;
+    text-decoration: underline;
+    transform: translateX(3px);
+}
+
+        }
+
+         
+
+    </style>
+
+        
+
+ <a href="index.html" class="back-link">Volver a Universidades Destacadas</a>
+</div>
+
+ 
+
+
+    
+
+</body>
+</html>

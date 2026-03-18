@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles - Universidad de las Artes de Yucatán</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 3px solid #8a2be2;
+            margin-bottom: 30px;
+        }
+
+        header img {
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            color: #8a2be2;
+            font-size: 2.2rem;
+        }
+
+        .section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+        }
+
+        .section h2 {
+            color: #8a2be2;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-left: 4px solid #8a2be2;
+            padding-left: 10px;
+        }
+
+        .category {
+            font-size: 1.2rem;
+            font-weight: bold;
+            background-color: #f3e9ff;
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 10px 0;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-left: 10px;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .map-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #8a2be2;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-link:hover {
+            background-color: #6c1fb0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="imagen/ARTES.jpeg" alt="Campus de la Universidad de las Artes de Yucatán">
+            <h1>Universidad de las Artes de Yucatán</h1>
+            <p class="category">Categoría: Institución Pública Especializada en Artes</p>
+        </header>
+
+        <section class="section">
+            <h2>Programas Académicos Principales</h2>
+            <ul>
+                <li><strong>Licenciaturas en Artes Plásticas:</strong> Pintura, Escultura, Grabado, Diseño Gráfico, Diseño de Moda</li>
+                <li><strong>Licenciaturas en Artes Escénicas:</strong> Teatro, Danza Contemporánea, Danza Folclórica Yucateca</li>
+                <li><strong>Licenciaturas en Música:</strong> Música Clásica, Música Popular, Composición Musical, Interpretación Instrumental</li>
+                <li><strong>Licenciaturas en Artes Audiovisuales:</strong> Cine y Televisión, Animación Digital, Producción Audiovisual</li>
+                <li><strong>Posgrados y Especializaciones:</strong> Maestría en Artes Visuales, Especialización en Dirección Teatral, Especialización en Música Tradicional Yucateca</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Ubicación Principal</h2>
+            <p>Calle 55 por 46 y 48 No. 435, Centro, 97000 Mérida, Yuc.</p>
+            <div class="map-container">
+                <!-- Iframe de Google Maps con ubicación oficial de la Universidad de las Artes -->
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119151.524865147!2d-89.7030799383655!3d21.053276724612203!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f56731788edf73f%3A0xbfc11c6222236bc5!2sUniversidad%20de%20las%20Artes%20de%20Yucat%C3%A1n!5e0!3m2!1ses-419!2smx!4v1771706430536!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+               </iframe>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Características Destacadas</h2>
+            <p>Cuenta con talleres especializados, galerías de arte, un teatro universitario y participa activamente en festivales culturales de Yucatán. Además, fomenta la preservación de expresiones artísticas tradicionales como la música yucateca y el bordado de Mérida.</p>
+        </section>
+
+        <a href="index.html" class="back-link">Volver a Universidades Destacadas</a>
+    </div>
+</body>
+</html>
